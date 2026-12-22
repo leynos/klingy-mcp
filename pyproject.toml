@@ -11,7 +11,7 @@ dependencies = []
 dev = [
     "pyyaml>=6.0.3,<7.0",
     "pytest",
-    "ruff>=0.17.5",
+    "ruff>=0.17.7",
     "pyright",
     "pytest-timeout",
     "pytest-xdist",
