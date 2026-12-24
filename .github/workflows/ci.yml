@@ -41,7 +41,7 @@ jobs:
       - name: Install mdtablefix
         # `make check-fmt` runs `mdtablefix --check --git`; this pins the
         # version the estate formats with.
-        uses: leynos/shared-actions/.github/actions/install-mdtablefix@46fdc6895e463f3b4eb6f015cdb983ba4b4e705f
+        uses: leynos/shared-actions/.github/actions/install-mdtablefix@c5fd4260f2c9f5477aca5107921a698f6c2f664f
         with:
           version: "0.6.1"
 
@@ -62,7 +62,7 @@ jobs:
         run: make spelling
 
       - name: Install the YAML lint tools
-        uses: leynos/shared-actions/.github/actions/install-yaml-lint@46fdc6895e463f3b4eb6f015cdb983ba4b4e705f
+        uses: leynos/shared-actions/.github/actions/install-yaml-lint@c5fd4260f2c9f5477aca5107921a698f6c2f664f
       - name: Run ruff
         run: make lint
 
@@ -76,7 +76,7 @@ jobs:
       # match that workflow's field for field.
       - name: Run tests with coverage
         if: github.event_name == 'pull_request'
-        uses: leynos/shared-actions/.github/actions/generate-coverage@46fdc6895e463f3b4eb6f015cdb983ba4b4e705f
+        uses: leynos/shared-actions/.github/actions/generate-coverage@c5fd4260f2c9f5477aca5107921a698f6c2f664f
         with:
           output-path: coverage.xml
           format: cobertura
