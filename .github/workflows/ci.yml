@@ -81,6 +81,5 @@ jobs:
           output-path: coverage.xml
           format: cobertura
           python-source: ./klingy_mcp
-          pytest-workers: ''
           with-ratchet: 'true'
           publish-artefact: 'false'
