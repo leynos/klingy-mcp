@@ -70,7 +70,6 @@ jobs:
           output-path: coverage.xml
           format: cobertura
           python-source: ./klingy_mcp
-          pytest-workers: ''
           with-ratchet: 'true'
 
       # No env binds the token. The uploader is a composite action: a token in
